@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "947976075449",
+    "project_id": "health-gaurdian-cec84",
+    "storage_bucket": "health-gaurdian-cec84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947976075449:android:7d31cea0b82fbaccdc4368",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZPQnWiD3pGLDqWf2hNCXXzznGHecYchA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
